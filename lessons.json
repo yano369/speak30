@@ -1,0 +1,271 @@
+{
+  "stages": [
+    [
+      "01–07",
+      "认识新同事",
+      "用 3 句话介绍自己，再接住 2 个简单追问。"
+    ],
+    [
+      "08–14",
+      "参加远程站会",
+      "用 30–45 秒说清昨天、今天和需要的帮助。"
+    ],
+    [
+      "15–21",
+      "澄清需求与排查问题",
+      "听出问题和影响，主动问清 2 个细节，确认下一步。"
+    ],
+    [
+      "22–28",
+      "讲项目与模拟面试",
+      "用 60–90 秒讲一个项目，回答 2 个未准备的追问。"
+    ],
+    [
+      "29–30",
+      "迁移与复测",
+      "对比首日录音，找出最值得继续练的一个环节。"
+    ]
+  ],
+  "lessons": [
+    {
+      "title": "第一次见面",
+      "cues": "岗位、日常任务、兴趣",
+      "question": "What do you do?",
+      "answer": "I'm a backend developer. I build APIs. I like solving problems.",
+      "task": "先用手机录 30 秒自我介绍，不写稿。说出岗位、任务、兴趣，卡住也保留原录音。",
+      "listening": "I'm a web developer. I build websites for small shops. In my free time, I love playing tennis."
+    },
+    {
+      "title": "我的一天",
+      "cues": "开始时间、第一件事、午休活动",
+      "question": "How do you start your day?",
+      "answer": "I usually check my messages first. Then I plan my day.",
+      "task": "用 first、then、after that 串起早上的 3 件事。",
+      "listening": "I start work at nine. First, I check my email. At lunch, I take a short walk."
+    },
+    {
+      "title": "午饭闲聊",
+      "cues": "吃什么、在哪里、和谁",
+      "question": "Where do you usually have lunch?",
+      "answer": "I usually eat near the office. How about you?",
+      "task": "答完后反问对方，听完再说一个相同点或不同点。",
+      "listening": "I usually have noodles for lunch. There's a small restaurant near our office. I go there with my team."
+    },
+    {
+      "title": "周末聊什么",
+      "cues": "时间、活动、感受",
+      "question": "How was your weekend?",
+      "answer": "I went for a walk on Saturday. It was nice to get outside.",
+      "task": "说 2 件过去发生的事，再加一句感受。",
+      "listening": "On Sunday, I went to the park. I played soccer with my friends. It was a lot of fun."
+    },
+    {
+      "title": "没听懂怎么办",
+      "cues": "人名、日期、时间",
+      "question": "Can we meet on Thursday at three?",
+      "answer": "Sorry, I missed the time. Could you say it again?",
+      "task": "主动请求重复，再用 So, Thursday at three, right? 核对，换个时间再练。",
+      "listening": "Hi, this is Ben. Let's meet on Thursday. Can we start at three in the afternoon?"
+    },
+    {
+      "title": "为什么学英语",
+      "cues": "动机、期待的工作、想学的技能",
+      "question": "Why are you learning English?",
+      "answer": "I want to work with people from different countries.",
+      "task": "用 I want to… 和 because… 说一个真实目标，追问对方的目标。",
+      "listening": "I study English to talk to more people. I'd like to work on a remote team. I want to learn how to give a talk in English."
+    },
+    {
+      "title": "周测一 · 认识同事",
+      "cues": "岗位、任务、爱好",
+      "question": "Can you tell me a little about yourself?",
+      "answer": "I work on backend services. Outside work, I enjoy cooking.",
+      "task": "先不看示范，介绍自己并回答 2 个陌生追问。回听第 1 天，找一句现在说得更顺的话。",
+      "listening": "I'm a designer. I make mobile apps easier to use. I like taking photos on weekends."
+    },
+    {
+      "title": "昨天做了什么",
+      "cues": "任务、完成时间、结果",
+      "question": "What did you work on yesterday?",
+      "answer": "I fixed a bug and added a test for it.",
+      "task": "把昨天的一件事说两遍，第二遍加上结果。",
+      "listening": "Yesterday I worked on the login page. I finished at four. Now people can sign in with their email."
+    },
+    {
+      "title": "今天的安排",
+      "cues": "任务、优先级、截止时间",
+      "question": "What's your plan for today?",
+      "answer": "I'll review the changes first. Then I'll run the tests.",
+      "task": "说出先后顺序，再回答哪件事最重要、为什么。",
+      "listening": "I have two things to do today. I'll fix the search page first. The new report can wait until Friday."
+    },
+    {
+      "title": "进度卡在哪里",
+      "cues": "卡点、影响、需要的人",
+      "question": "Is anything blocking you?",
+      "answer": "I'm waiting for the test data. Can you help me get it?",
+      "task": "先描述卡点，再提出一个具体请求；再练一遍没有卡点时的说法。",
+      "listening": "I don't have the test data yet. I can't finish my tests without it. I need some help from Amy."
+    },
+    {
+      "title": "约跨时区会议",
+      "cues": "日期、时间、时区",
+      "question": "When are you free for a quick call?",
+      "answer": "I'm free at 3 p.m. Beijing time. Does that work for you?",
+      "task": "提出两个时间，确认最终日期、时间和时区。",
+      "listening": "Can we talk next Monday? How about ten in the morning? That's ten in Beijing, not London."
+    },
+    {
+      "title": "请同事看代码",
+      "cues": "改动、重点、期望回复时间",
+      "question": "What should I look at in this change?",
+      "answer": "Could you check how I handle errors? Tomorrow is fine.",
+      "task": "口头请求评审，再写一条 2 句英文消息，说明重点和期限。",
+      "listening": "I changed the login page. Could you check the error messages? Please let me know before lunch tomorrow."
+    },
+    {
+      "title": "进度有变化",
+      "cues": "原计划、原因、新时间",
+      "question": "Are we still on track for Friday?",
+      "answer": "We need another day for testing. Can we move it to Monday?",
+      "task": "说明延期原因，给新时间；如果对方不同意，问哪部分优先。",
+      "listening": "We planned to finish on Friday. The tests are taking longer than we expected. We can finish on Monday instead."
+    },
+    {
+      "title": "周测二 · 远程站会",
+      "cues": "已完成事项、下一步、卡点",
+      "question": "Can you give us a quick update?",
+      "answer": "Yesterday I finished the API. Today I'll test it. I still need some sample data.",
+      "task": "录 30–45 秒站会发言。三项各说一句，再回答一个追问，最后写 3 行异步更新。",
+      "listening": "Yesterday I finished the order page. Today I'll test it on my phone. I still need a test account."
+    },
+    {
+      "title": "需求究竟是什么",
+      "cues": "谁在用、要做什么、目的",
+      "question": "Can we add an export button?",
+      "answer": "Who needs this feature? What should the file include?",
+      "task": "不要马上承诺。先问 2 个细节，再用 So you need… 复述需求。",
+      "listening": "Our sales team needs a new button. They want to download their orders. They use this list to prepare a weekly report."
+    },
+    {
+      "title": "确认异常情况",
+      "cues": "触发条件、预期行为、提示信息",
+      "question": "What happens if the upload fails?",
+      "answer": "Should we show an error or try again?",
+      "task": "提出两种处理方式，请对方选一种，再复述决定。",
+      "listening": "Sometimes the network goes down during an upload. When that happens, please keep the file. Show a message that says, try again later."
+    },
+    {
+      "title": "复现一个问题",
+      "cues": "操作、预期、实际结果",
+      "question": "What happens when you click Save?",
+      "answer": "I click Save, but nothing happens. I expected a confirmation.",
+      "task": "按操作、预期、实际结果描述一个虚构问题，请对方复述。",
+      "listening": "I opened my profile and clicked save. I expected to see my new photo. Instead, the page went blank."
+    },
+    {
+      "title": "描述接口变慢",
+      "cues": "原耗时、当前耗时、受影响功能",
+      "question": "How slow is the search page?",
+      "answer": "It used to take one second. Now it takes five.",
+      "task": "听完先复述数字和单位，再用自己的例子描述一次前后变化。",
+      "listening": "The search page used to load in one second. Now it takes six seconds. The rest of the site is fine."
+    },
+    {
+      "title": "区分事实与猜测",
+      "cues": "已知事实、可能原因、验证办法",
+      "question": "Do you know what's causing the delay?",
+      "answer": "I'm not sure yet. It might be the database. I'll check the logs.",
+      "task": "用 I know… / It might be… / I'll check… 区分事实、猜测和行动。",
+      "listening": "Only large orders are slow. It might be a problem with the database. I'll check how long the queries take."
+    },
+    {
+      "title": "同步修复进度",
+      "cues": "改动、测试结果、剩余风险",
+      "question": "How do we know the fix works?",
+      "answer": "The test passed. We still need to check it under heavy traffic.",
+      "task": "说明已验证的内容和仍需检查的内容，再约定下次更新时间。",
+      "listening": "We changed how we load images. The page now loads faster in our tests. We still need to check it on older phones."
+    },
+    {
+      "title": "周测三 · 接手故障",
+      "cues": "现象、影响、开始时间",
+      "question": "The search page is slow. Can you take a look?",
+      "answer": "When did it start? Is everyone affected? I'll check the logs first.",
+      "task": "请对方扮演同事。问 2 个细节，复述影响，再说明下一步；写 3 行英文交接。",
+      "listening": "Some customers can't pay for their orders. It only affects people using the mobile app. It started at nine this morning."
+    },
+    {
+      "title": "给非技术同事讲项目",
+      "cues": "使用者、痛点、收益",
+      "question": "What does your project do?",
+      "answer": "It helps small shops track orders in one place.",
+      "task": "选一个脱敏项目。不说框架名，让非技术同事听懂它帮了谁、怎么帮。",
+      "listening": "Our tool is for shop owners. They used to check three websites for new orders. Now they can see them all in one place."
+    },
+    {
+      "title": "说清个人贡献",
+      "cues": "团队目标、个人负责的部分、合作对象",
+      "question": "What was your role on the team?",
+      "answer": "We built the order system. I was responsible for the search API.",
+      "task": "先用 we 说团队目标，再用 I 说自己具体做了什么。",
+      "listening": "We built a booking system. I worked on the calendar. I worked closely with a designer to make it simple."
+    },
+    {
+      "title": "解释技术选择",
+      "cues": "备选方案、理由、代价",
+      "question": "Why did you choose that approach?",
+      "answer": "We chose a simpler design because it was easier to maintain.",
+      "task": "说明两个选项、选择理由和一个缺点。想不到术语时换普通词。",
+      "listening": "We could build our own tool or use an existing one. We chose the existing tool to save time. The downside is a monthly fee."
+    },
+    {
+      "title": "讲一个棘手问题",
+      "cues": "背景、困难、行动",
+      "question": "What was the hardest part?",
+      "answer": "Search was slow, so I checked the database queries.",
+      "task": "只讲一个难点。说清当时发生了什么、你负责什么、你做了什么。",
+      "listening": "We launched a new search feature. On busy days, the results took too long to load. I found and fixed a slow database query."
+    },
+    {
+      "title": "说明结果与反思",
+      "cues": "结果、证据、改进点",
+      "question": "What would you do differently next time?",
+      "answer": "I'd add tests earlier so we could catch problems sooner.",
+      "task": "接上昨天的故事，说结果和反思。没有可靠数字时描述可验证的变化。",
+      "listening": "After the change, we saw fewer errors. We checked the logs for a week to be sure. Next time, I'd test more cases before launch."
+    },
+    {
+      "title": "和面试官双向交流",
+      "cues": "协作方式、会议频率、工作时间",
+      "question": "Do you have any questions for us?",
+      "answer": "How does the team work across time zones?",
+      "task": "询问团队协作方式，根据回答临时追问一次，再确认是否需要固定重叠工时。",
+      "listening": "We share updates in writing. We meet twice a week. Everyone is online from two to four in the afternoon, London time."
+    },
+    {
+      "title": "周测四 · 项目面试",
+      "cues": "职责、困难、结果",
+      "question": "Can you walk me through a project you worked on?",
+      "answer": "The team needed a faster search page. I checked the queries and fixed a slow one.",
+      "task": "只看 4 个词：背景、任务、行动、结果。讲 60–90 秒，再接 2 个陌生追问。",
+      "listening": "I managed the checkout page. Some people were placing the same order twice. I fixed the problem, and we stopped seeing duplicate orders."
+    },
+    {
+      "title": "换一个岗位试试",
+      "cues": "产品、主要职责、协作方式",
+      "question": "What interests you about this role?",
+      "answer": "I'd like to build tools that other developers use every day.",
+      "task": "找一段公开英文岗位描述或让 AI 虚构一个岗位。说出一个匹配点、一个待补技能，再提一个问题。",
+      "listening": "We make tools for developers. You'll build and test new features. Most of our discussions happen in writing."
+    },
+    {
+      "title": "月末复测 · 同题再说",
+      "cues": "岗位、日常任务、兴趣",
+      "question": "What do you do?",
+      "answer": "I build backend services. I enjoy making slow features faster.",
+      "task": "先按第 1 天相同条件录 30 秒，再听新的同难度介绍。对比两次记录，最后做一轮不看稿的站会或项目问答。",
+      "listening": "I'm a software tester. I check mobile apps for bugs. After work, I like to cook."
+    }
+  ]
+}
